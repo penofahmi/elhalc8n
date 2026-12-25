@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Product;
 use App\Models\Project;
 use App\Models\Skill;
 use App\Models\Message;
@@ -12,6 +13,7 @@ class DashboardController extends Controller
 {
     public function index()
     {
+        $totalProducts = Product::count();
         $totalProjects = Project::count();
         $totalSkills = Skill::count();
         
@@ -30,6 +32,7 @@ class DashboardController extends Controller
 
         return Inertia::render('dashboard', [
             'stats' => [
+                'totalProducts' => $totalProducts,
                 'totalProjects' => $totalProjects,
                 'totalSkills' => $totalSkills,
                 'unreadMessages' => $unreadMessages,

@@ -1,260 +1,267 @@
 {
-  "_Typewriter-iO2prZ-w.js": {
-    "file": "assets/Typewriter-iO2prZ-w.js",
+  "_Typewriter-BHBu40dM.js": {
+    "file": "assets/Typewriter-BHBu40dM.js",
     "name": "Typewriter",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_app-layout-BDdErTYQ.js": {
-    "file": "assets/app-layout-BDdErTYQ.js",
+  "_app-layout-Dea2SccI.js": {
+    "file": "assets/app-layout-Dea2SccI.js",
     "name": "app-layout",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ]
   },
-  "_app-logo-icon-Ojlvgi7G.js": {
-    "file": "assets/app-logo-icon-Ojlvgi7G.js",
+  "_app-logo-icon-yNCY6xqW.js": {
+    "file": "assets/app-logo-icon-yNCY6xqW.js",
     "name": "app-logo-icon",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_arrow-left-DwQk02pF.js": {
-    "file": "assets/arrow-left-DwQk02pF.js",
+  "_arrow-left-Dso82bO9.js": {
+    "file": "assets/arrow-left-Dso82bO9.js",
     "name": "arrow-left",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_auth-layout-CNdDlcdz.js": {
-    "file": "assets/auth-layout-CNdDlcdz.js",
+  "_auth-layout-C9g_ZoBg.js": {
+    "file": "assets/auth-layout-C9g_ZoBg.js",
     "name": "auth-layout",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_chevron-right-imEvFjLb.js": {
-    "file": "assets/chevron-right-imEvFjLb.js",
-    "name": "chevron-right",
-    "imports": [
-      "_index-DJ99kOzD.js"
-    ]
-  },
-  "_confirm-modal-kESKo_mZ.js": {
-    "file": "assets/confirm-modal-kESKo_mZ.js",
+  "_confirm-modal-D0C2Yw27.js": {
+    "file": "assets/confirm-modal-D0C2Yw27.js",
     "name": "confirm-modal",
     "imports": [
-      "_index-DJ99kOzD.js",
+      "_index-CbfmuD-y.js",
       "resources/js/app.tsx"
     ]
   },
-  "_dialog-aGJ1v4Au.js": {
-    "file": "assets/dialog-aGJ1v4Au.js",
+  "_dialog-Cvx0HG18.js": {
+    "file": "assets/dialog-Cvx0HG18.js",
     "name": "dialog",
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-layout-Dea2SccI.js",
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_eye-DXJZxgDE.js": {
-    "file": "assets/eye-DXJZxgDE.js",
+  "_external-link-Bsws5cwE.js": {
+    "file": "assets/external-link-Bsws5cwE.js",
+    "name": "external-link",
+    "imports": [
+      "_index-CbfmuD-y.js"
+    ]
+  },
+  "_eye-D4ORKJWe.js": {
+    "file": "assets/eye-D4ORKJWe.js",
     "name": "eye",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_github-B0-pcnjj.js": {
-    "file": "assets/github-B0-pcnjj.js",
+  "_github-BbwD-R2e.js": {
+    "file": "assets/github-BbwD-R2e.js",
     "name": "github",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_glass-card-iRwM-3IL.js": {
-    "file": "assets/glass-card-iRwM-3IL.js",
+  "_glass-card-BX-u5MEN.js": {
+    "file": "assets/glass-card-BX-u5MEN.js",
     "name": "glass-card",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_glass-table-DOMmaqe4.js": {
-    "file": "assets/glass-table-DOMmaqe4.js",
+  "_glass-table-Ci5Mx0v9.js": {
+    "file": "assets/glass-table-Ci5Mx0v9.js",
     "name": "glass-table",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_index-4AL44gzh.js": {
-    "file": "assets/index-4AL44gzh.js",
+  "_index-BP8E_YIE.js": {
+    "file": "assets/index-BP8E_YIE.js",
     "name": "index",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_index-B0fQil9j.js": {
-    "file": "assets/index-B0fQil9j.js",
-    "name": "index",
-    "imports": [
-      "_index-DJ99kOzD.js"
-    ]
-  },
-  "_index-B7HA6ZPc.js": {
-    "file": "assets/index-B7HA6ZPc.js",
-    "name": "index",
-    "imports": [
-      "_index-DJ99kOzD.js",
-      "_index-4AL44gzh.js"
-    ]
-  },
-  "_index-Cfk1Y1MZ.js": {
-    "file": "assets/index-Cfk1Y1MZ.js",
-    "name": "index",
-    "imports": [
-      "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
-    ]
-  },
-  "_index-DJ99kOzD.js": {
-    "file": "assets/index-DJ99kOzD.js",
+  "_index-CbfmuD-y.js": {
+    "file": "assets/index-CbfmuD-y.js",
     "name": "index",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_index-DPjitf36.js": {
-    "file": "assets/index-DPjitf36.js",
+  "_index-CfLf8SOs.js": {
+    "file": "assets/index-CfLf8SOs.js",
     "name": "index",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js",
+      "_index-CwDnp7VD.js"
     ]
   },
-  "_input-BcbBZsI8.js": {
-    "file": "assets/input-BcbBZsI8.js",
+  "_index-CwDnp7VD.js": {
+    "file": "assets/index-CwDnp7VD.js",
+    "name": "index",
+    "imports": [
+      "_index-CbfmuD-y.js"
+    ]
+  },
+  "_index-DRAR88iK.js": {
+    "file": "assets/index-DRAR88iK.js",
+    "name": "index",
+    "imports": [
+      "resources/js/app.tsx",
+      "_app-logo-icon-yNCY6xqW.js"
+    ]
+  },
+  "_index-DUtabGQC.js": {
+    "file": "assets/index-DUtabGQC.js",
+    "name": "index",
+    "imports": [
+      "_index-CbfmuD-y.js"
+    ]
+  },
+  "_input-DUR09-7l.js": {
+    "file": "assets/input-DUR09-7l.js",
     "name": "input",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_input-error-srFfumao.js": {
-    "file": "assets/input-error-srFfumao.js",
+  "_input-error-87XC6LL4.js": {
+    "file": "assets/input-error-87XC6LL4.js",
     "name": "input-error",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_label-Ss5CQl0r.js": {
-    "file": "assets/label-Ss5CQl0r.js",
+  "_label-CGzV2DCG.js": {
+    "file": "assets/label-CGzV2DCG.js",
     "name": "label",
     "imports": [
       "resources/js/app.tsx",
-      "_index-Cfk1Y1MZ.js",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_index-DRAR88iK.js",
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_layout-CzCaKg16.js": {
-    "file": "assets/layout-CzCaKg16.js",
+  "_layout-BkYk22uF.js": {
+    "file": "assets/layout-BkYk22uF.js",
     "name": "layout",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-Cfk1Y1MZ.js",
-      "_app-layout-BDdErTYQ.js",
-      "_index-DJ99kOzD.js",
-      "_index-DPjitf36.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-DRAR88iK.js",
+      "_app-layout-Dea2SccI.js",
+      "_index-CbfmuD-y.js",
+      "_index-BP8E_YIE.js"
     ]
   },
-  "_loader-circle-BBnceLkY.js": {
-    "file": "assets/loader-circle-BBnceLkY.js",
+  "_loader-circle-CW0qQtdN.js": {
+    "file": "assets/loader-circle-CW0qQtdN.js",
     "name": "loader-circle",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_monitor-CCrItojP.js": {
-    "file": "assets/monitor-CCrItojP.js",
+  "_monitor-R9Ey3LED.js": {
+    "file": "assets/monitor-R9Ey3LED.js",
     "name": "monitor",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_pagination-CXmptSAw.js": {
-    "file": "assets/pagination-CXmptSAw.js",
+  "_pagination-C6XU8O3b.js": {
+    "file": "assets/pagination-C6XU8O3b.js",
     "name": "pagination",
     "imports": [
-      "_index-DJ99kOzD.js",
+      "_index-CbfmuD-y.js",
       "resources/js/app.tsx",
-      "_chevron-right-imEvFjLb.js"
+      "_rocket-CILv_2p_.js"
     ]
   },
-  "_refresh-cw-CaKMS0q7.js": {
-    "file": "assets/refresh-cw-CaKMS0q7.js",
+  "_refresh-cw-eHnMdg-i.js": {
+    "file": "assets/refresh-cw-eHnMdg-i.js",
     "name": "refresh-cw",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_save-1U54N9La.js": {
-    "file": "assets/save-1U54N9La.js",
+  "_rocket-CILv_2p_.js": {
+    "file": "assets/rocket-CILv_2p_.js",
+    "name": "rocket",
+    "imports": [
+      "_index-CbfmuD-y.js"
+    ]
+  },
+  "_save-D1v71Qvh.js": {
+    "file": "assets/save-D1v71Qvh.js",
     "name": "save",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_spinner-pCoKEn0N.js": {
-    "file": "assets/spinner-pCoKEn0N.js",
+  "_spinner-CWyqrqlU.js": {
+    "file": "assets/spinner-CWyqrqlU.js",
     "name": "spinner",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_loader-circle-BBnceLkY.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_loader-circle-CW0qQtdN.js"
     ]
   },
-  "_square-pen-CBFqrygR.js": {
-    "file": "assets/square-pen-CBFqrygR.js",
+  "_square-pen-CqRmLK9q.js": {
+    "file": "assets/square-pen-CqRmLK9q.js",
     "name": "square-pen",
     "imports": [
-      "_index-DJ99kOzD.js"
+      "_index-CbfmuD-y.js"
     ]
   },
-  "_text-link-BoJhFYO1.js": {
-    "file": "assets/text-link-BoJhFYO1.js",
+  "_text-link-BT3aIzwc.js": {
+    "file": "assets/text-link-BT3aIzwc.js",
     "name": "text-link",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js"
+      "_app-logo-icon-yNCY6xqW.js"
     ]
   },
-  "_transition-Di-F2IUb.js": {
-    "file": "assets/transition-Di-F2IUb.js",
+  "_transition-hItmnoVZ.js": {
+    "file": "assets/transition-hItmnoVZ.js",
     "name": "transition",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_use-two-factor-auth-Cp_EwRxG.js": {
-    "file": "assets/use-two-factor-auth-Cp_EwRxG.js",
+  "_use-two-factor-auth-CxUPTJCz.js": {
+    "file": "assets/use-two-factor-auth-CxUPTJCz.js",
     "name": "use-two-factor-auth",
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-DPjitf36.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-BP8E_YIE.js"
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-vGVSNGno.css",
+    "file": "assets/app-C9pG238o.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -263,7 +270,7 @@
     ]
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-DRoRcrpD.js",
+    "file": "assets/app-CnLa4OTe.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
@@ -272,8 +279,11 @@
       "resources/js/pages/admin/experiences/Index.tsx",
       "resources/js/pages/admin/messages/Index.tsx",
       "resources/js/pages/admin/messages/Show.tsx",
+      "resources/js/pages/admin/products/Form.tsx",
+      "resources/js/pages/admin/products/Index.tsx",
       "resources/js/pages/admin/projects/Form.tsx",
       "resources/js/pages/admin/projects/Index.tsx",
+      "resources/js/pages/admin/site-settings/Index.tsx",
       "resources/js/pages/admin/skills/Form.tsx",
       "resources/js/pages/admin/skills/Index.tsx",
       "resources/js/pages/auth/confirm-password.tsx",
@@ -290,426 +300,493 @@
       "resources/js/pages/welcome.tsx"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/experiences/Form.tsx": {
-    "file": "assets/Form-BK23ZKX1.js",
+    "file": "assets/Form-Dl5_sJbS.js",
     "name": "Form",
     "src": "resources/js/pages/admin/experiences/Form.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_arrow-left-DwQk02pF.js",
-      "_save-1U54N9La.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_arrow-left-Dso82bO9.js",
+      "_save-D1v71Qvh.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/experiences/Index.tsx": {
-    "file": "assets/Index-CACc-ICF.js",
+    "file": "assets/Index-CKQt-3Z6.js",
     "name": "Index",
     "src": "resources/js/pages/admin/experiences/Index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_glass-table-DOMmaqe4.js",
-      "_confirm-modal-kESKo_mZ.js",
-      "_pagination-CXmptSAw.js",
-      "_square-pen-CBFqrygR.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_pagination-C6XU8O3b.js",
+      "_square-pen-CqRmLK9q.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/messages/Index.tsx": {
-    "file": "assets/Index-C8KxVrHi.js",
+    "file": "assets/Index-Ckt1w1_g.js",
     "name": "Index",
     "src": "resources/js/pages/admin/messages/Index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_glass-table-DOMmaqe4.js",
-      "_confirm-modal-kESKo_mZ.js",
-      "_pagination-CXmptSAw.js",
-      "_eye-DXJZxgDE.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_pagination-C6XU8O3b.js",
+      "_eye-D4ORKJWe.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/messages/Show.tsx": {
-    "file": "assets/Show-nqrhRfX2.js",
+    "file": "assets/Show-DZjkn50j.js",
     "name": "Show",
     "src": "resources/js/pages/admin/messages/Show.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_confirm-modal-kESKo_mZ.js",
-      "_arrow-left-DwQk02pF.js",
-      "_index-DJ99kOzD.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_arrow-left-Dso82bO9.js",
+      "_index-CbfmuD-y.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
+    ]
+  },
+  "resources/js/pages/admin/products/Form.tsx": {
+    "file": "assets/Form-BviSj5cx.js",
+    "name": "Form",
+    "src": "resources/js/pages/admin/products/Form.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_arrow-left-Dso82bO9.js",
+      "_save-D1v71Qvh.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
+    ],
+    "css": [
+      "assets/app-C9pG238o.css"
+    ]
+  },
+  "resources/js/pages/admin/products/Index.tsx": {
+    "file": "assets/Index-BXzIDrQM.js",
+    "name": "Index",
+    "src": "resources/js/pages/admin/products/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_pagination-C6XU8O3b.js",
+      "_external-link-Bsws5cwE.js",
+      "_square-pen-CqRmLK9q.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
+    ],
+    "css": [
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/projects/Form.tsx": {
-    "file": "assets/Form-BeUgBHJz.js",
+    "file": "assets/Form-DGRWN7Ct.js",
     "name": "Form",
     "src": "resources/js/pages/admin/projects/Form.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_arrow-left-DwQk02pF.js",
-      "_save-1U54N9La.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_arrow-left-Dso82bO9.js",
+      "_save-D1v71Qvh.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/projects/Index.tsx": {
-    "file": "assets/Index-DAaXH0v9.js",
+    "file": "assets/Index-BY7g12RV.js",
     "name": "Index",
     "src": "resources/js/pages/admin/projects/Index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_glass-table-DOMmaqe4.js",
-      "_confirm-modal-kESKo_mZ.js",
-      "_pagination-CXmptSAw.js",
-      "_square-pen-CBFqrygR.js",
-      "_github-B0-pcnjj.js",
-      "_refresh-cw-CaKMS0q7.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_pagination-C6XU8O3b.js",
+      "_square-pen-CqRmLK9q.js",
+      "_github-BbwD-R2e.js",
+      "_refresh-cw-eHnMdg-i.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
+    ]
+  },
+  "resources/js/pages/admin/site-settings/Index.tsx": {
+    "file": "assets/Index-D5lFZs1g.js",
+    "name": "Index",
+    "src": "resources/js/pages/admin/site-settings/Index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.tsx",
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_external-link-Bsws5cwE.js",
+      "_square-pen-CqRmLK9q.js",
+      "_save-D1v71Qvh.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
+    ],
+    "css": [
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/skills/Form.tsx": {
-    "file": "assets/Form-qKhk6Eeo.js",
+    "file": "assets/Form-Cv0ezPBv.js",
     "name": "Form",
     "src": "resources/js/pages/admin/skills/Form.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_arrow-left-DwQk02pF.js",
-      "_save-1U54N9La.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_arrow-left-Dso82bO9.js",
+      "_save-D1v71Qvh.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/admin/skills/Index.tsx": {
-    "file": "assets/Index-Dbuq4nfI.js",
+    "file": "assets/Index-PsSrN297.js",
     "name": "Index",
     "src": "resources/js/pages/admin/skills/Index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_glass-card-iRwM-3IL.js",
-      "_glass-table-DOMmaqe4.js",
-      "_confirm-modal-kESKo_mZ.js",
-      "_pagination-CXmptSAw.js",
-      "_square-pen-CBFqrygR.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-layout-Dea2SccI.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_confirm-modal-D0C2Yw27.js",
+      "_pagination-C6XU8O3b.js",
+      "_square-pen-CqRmLK9q.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/confirm-password.tsx": {
-    "file": "assets/confirm-password-CZ0oAw13.js",
+    "file": "assets/confirm-password-Bgv1XLXl.js",
     "name": "confirm-password",
     "src": "resources/js/pages/auth/confirm-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_input-error-srFfumao.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_input-BcbBZsI8.js",
-      "_label-Ss5CQl0r.js",
-      "_spinner-pCoKEn0N.js",
-      "_auth-layout-CNdDlcdz.js",
-      "_index-4AL44gzh.js",
-      "_index-Cfk1Y1MZ.js",
-      "_loader-circle-BBnceLkY.js",
-      "_index-DJ99kOzD.js"
+      "_input-error-87XC6LL4.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_input-DUR09-7l.js",
+      "_label-CGzV2DCG.js",
+      "_spinner-CWyqrqlU.js",
+      "_auth-layout-C9g_ZoBg.js",
+      "_index-CwDnp7VD.js",
+      "_index-DRAR88iK.js",
+      "_loader-circle-CW0qQtdN.js",
+      "_index-CbfmuD-y.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/forgot-password.tsx": {
-    "file": "assets/forgot-password-DyFNd4my.js",
+    "file": "assets/forgot-password-CygouZd8.js",
     "name": "forgot-password",
     "src": "resources/js/pages/auth/forgot-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_input-error-srFfumao.js",
-      "_text-link-BoJhFYO1.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_input-BcbBZsI8.js",
-      "_label-Ss5CQl0r.js",
-      "_auth-layout-CNdDlcdz.js",
-      "_index-DJ99kOzD.js",
-      "_index-B7HA6ZPc.js",
-      "_loader-circle-BBnceLkY.js",
-      "_index-Cfk1Y1MZ.js",
-      "_index-4AL44gzh.js"
+      "_input-error-87XC6LL4.js",
+      "_text-link-BT3aIzwc.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_input-DUR09-7l.js",
+      "_label-CGzV2DCG.js",
+      "_auth-layout-C9g_ZoBg.js",
+      "_index-CbfmuD-y.js",
+      "_index-CfLf8SOs.js",
+      "_loader-circle-CW0qQtdN.js",
+      "_index-DRAR88iK.js",
+      "_index-CwDnp7VD.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/login.tsx": {
-    "file": "assets/login-WfK_JAfe.js",
+    "file": "assets/login-BzClXPi9.js",
     "name": "login",
     "src": "resources/js/pages/auth/login.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Typewriter-iO2prZ-w.js"
+      "_Typewriter-BHBu40dM.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/reset-password.tsx": {
-    "file": "assets/reset-password-Cb95v_Hg.js",
+    "file": "assets/reset-password-B4yji_7l.js",
     "name": "reset-password",
     "src": "resources/js/pages/auth/reset-password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_input-error-srFfumao.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_input-BcbBZsI8.js",
-      "_label-Ss5CQl0r.js",
-      "_spinner-pCoKEn0N.js",
-      "_auth-layout-CNdDlcdz.js",
-      "_index-B7HA6ZPc.js",
-      "_index-Cfk1Y1MZ.js",
-      "_loader-circle-BBnceLkY.js",
-      "_index-DJ99kOzD.js",
-      "_index-4AL44gzh.js"
+      "_input-error-87XC6LL4.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_input-DUR09-7l.js",
+      "_label-CGzV2DCG.js",
+      "_spinner-CWyqrqlU.js",
+      "_auth-layout-C9g_ZoBg.js",
+      "_index-CfLf8SOs.js",
+      "_index-DRAR88iK.js",
+      "_loader-circle-CW0qQtdN.js",
+      "_index-CbfmuD-y.js",
+      "_index-CwDnp7VD.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/two-factor-challenge.tsx": {
-    "file": "assets/two-factor-challenge-BTSfVm-p.js",
+    "file": "assets/two-factor-challenge-Bm9-OG2b.js",
     "name": "two-factor-challenge",
     "src": "resources/js/pages/auth/two-factor-challenge.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_use-two-factor-auth-Cp_EwRxG.js",
-      "_input-error-srFfumao.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_input-BcbBZsI8.js",
-      "_auth-layout-CNdDlcdz.js",
-      "_index-DPjitf36.js",
-      "_index-DJ99kOzD.js"
+      "_use-two-factor-auth-CxUPTJCz.js",
+      "_input-error-87XC6LL4.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_input-DUR09-7l.js",
+      "_auth-layout-C9g_ZoBg.js",
+      "_index-BP8E_YIE.js",
+      "_index-CbfmuD-y.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/auth/verify-email.tsx": {
-    "file": "assets/verify-email-BJMWcmLW.js",
+    "file": "assets/verify-email-Dp_BSQyo.js",
     "name": "verify-email",
     "src": "resources/js/pages/auth/verify-email.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_text-link-BoJhFYO1.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_spinner-pCoKEn0N.js",
-      "_auth-layout-CNdDlcdz.js",
-      "_index-DJ99kOzD.js",
-      "_index-B0fQil9j.js",
-      "_loader-circle-BBnceLkY.js"
+      "_text-link-BT3aIzwc.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_spinner-CWyqrqlU.js",
+      "_auth-layout-C9g_ZoBg.js",
+      "_index-CbfmuD-y.js",
+      "_index-DUtabGQC.js",
+      "_loader-circle-CW0qQtdN.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/dashboard.tsx": {
-    "file": "assets/dashboard-DCMKE2-k.js",
+    "file": "assets/dashboard-B4zjZN07.js",
     "name": "dashboard",
     "src": "resources/js/pages/dashboard.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-layout-BDdErTYQ.js",
-      "_index-DJ99kOzD.js",
-      "_glass-card-iRwM-3IL.js",
-      "_glass-table-DOMmaqe4.js",
-      "_chevron-right-imEvFjLb.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-Cfk1Y1MZ.js"
+      "_app-layout-Dea2SccI.js",
+      "_index-CbfmuD-y.js",
+      "_glass-card-BX-u5MEN.js",
+      "_glass-table-Ci5Mx0v9.js",
+      "_rocket-CILv_2p_.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-DRAR88iK.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/settings/appearance.tsx": {
-    "file": "assets/appearance-DY1KzC6k.js",
+    "file": "assets/appearance-uzvxiCLm.js",
     "name": "appearance",
     "src": "resources/js/pages/settings/appearance.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_index-DJ99kOzD.js",
-      "_monitor-CCrItojP.js",
-      "_layout-CzCaKg16.js",
-      "_app-layout-BDdErTYQ.js",
-      "_index-Cfk1Y1MZ.js",
-      "_index-DPjitf36.js",
-      "_chevron-right-imEvFjLb.js"
+      "_app-logo-icon-yNCY6xqW.js",
+      "_index-CbfmuD-y.js",
+      "_monitor-R9Ey3LED.js",
+      "_layout-BkYk22uF.js",
+      "_app-layout-Dea2SccI.js",
+      "_index-DRAR88iK.js",
+      "_index-BP8E_YIE.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/settings/password.tsx": {
-    "file": "assets/password-DS0JTQau.js",
+    "file": "assets/password-BHrXNK00.js",
     "name": "password",
     "src": "resources/js/pages/settings/password.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_layout-CzCaKg16.js",
-      "_input-error-srFfumao.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_input-BcbBZsI8.js",
-      "_label-Ss5CQl0r.js",
-      "_app-layout-BDdErTYQ.js",
-      "_index-DJ99kOzD.js",
-      "_transition-Di-F2IUb.js",
-      "_index-Cfk1Y1MZ.js",
-      "_index-DPjitf36.js",
-      "_chevron-right-imEvFjLb.js"
+      "_layout-BkYk22uF.js",
+      "_input-error-87XC6LL4.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_input-DUR09-7l.js",
+      "_label-CGzV2DCG.js",
+      "_app-layout-Dea2SccI.js",
+      "_index-CbfmuD-y.js",
+      "_transition-hItmnoVZ.js",
+      "_index-DRAR88iK.js",
+      "_index-BP8E_YIE.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/settings/profile.tsx": {
-    "file": "assets/profile-BMg6GZ2O.js",
+    "file": "assets/profile-hhCMvYpi.js",
     "name": "profile",
     "src": "resources/js/pages/settings/profile.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_layout-CzCaKg16.js",
-      "_input-error-srFfumao.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_dialog-aGJ1v4Au.js",
-      "_input-BcbBZsI8.js",
-      "_label-Ss5CQl0r.js",
-      "_index-DJ99kOzD.js",
-      "_app-layout-BDdErTYQ.js",
-      "_index-B0fQil9j.js",
-      "_transition-Di-F2IUb.js",
-      "_index-Cfk1Y1MZ.js",
-      "_index-DPjitf36.js",
-      "_chevron-right-imEvFjLb.js"
+      "_layout-BkYk22uF.js",
+      "_input-error-87XC6LL4.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_dialog-Cvx0HG18.js",
+      "_input-DUR09-7l.js",
+      "_label-CGzV2DCG.js",
+      "_index-CbfmuD-y.js",
+      "_app-layout-Dea2SccI.js",
+      "_index-DUtabGQC.js",
+      "_transition-hItmnoVZ.js",
+      "_index-DRAR88iK.js",
+      "_index-BP8E_YIE.js",
+      "_rocket-CILv_2p_.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/settings/two-factor.tsx": {
-    "file": "assets/two-factor-DfVDpzY8.js",
+    "file": "assets/two-factor-BfWPytgy.js",
     "name": "two-factor",
     "src": "resources/js/pages/settings/two-factor.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_layout-CzCaKg16.js",
-      "_app-logo-icon-Ojlvgi7G.js",
-      "_app-layout-BDdErTYQ.js",
-      "_index-DPjitf36.js",
-      "_index-DJ99kOzD.js",
-      "_eye-DXJZxgDE.js",
-      "_refresh-cw-CaKMS0q7.js",
-      "_use-two-factor-auth-Cp_EwRxG.js",
-      "_input-error-srFfumao.js",
-      "_dialog-aGJ1v4Au.js",
-      "_spinner-pCoKEn0N.js",
-      "_index-Cfk1Y1MZ.js",
-      "_chevron-right-imEvFjLb.js",
-      "_loader-circle-BBnceLkY.js"
+      "_layout-BkYk22uF.js",
+      "_app-logo-icon-yNCY6xqW.js",
+      "_app-layout-Dea2SccI.js",
+      "_index-BP8E_YIE.js",
+      "_index-CbfmuD-y.js",
+      "_eye-D4ORKJWe.js",
+      "_refresh-cw-eHnMdg-i.js",
+      "_use-two-factor-auth-CxUPTJCz.js",
+      "_input-error-87XC6LL4.js",
+      "_dialog-Cvx0HG18.js",
+      "_spinner-CWyqrqlU.js",
+      "_index-DRAR88iK.js",
+      "_rocket-CILv_2p_.js",
+      "_loader-circle-CW0qQtdN.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   },
   "resources/js/pages/welcome.tsx": {
-    "file": "assets/welcome-B8QKE5oO.js",
+    "file": "assets/welcome-DbVKLcN3.js",
     "name": "welcome",
     "src": "resources/js/pages/welcome.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_index-DJ99kOzD.js",
-      "_Typewriter-iO2prZ-w.js",
-      "_github-B0-pcnjj.js",
-      "_chevron-right-imEvFjLb.js",
-      "_monitor-CCrItojP.js"
+      "_index-CbfmuD-y.js",
+      "_Typewriter-BHBu40dM.js",
+      "_rocket-CILv_2p_.js",
+      "_external-link-Bsws5cwE.js",
+      "_github-BbwD-R2e.js",
+      "_monitor-R9Ey3LED.js"
     ],
     "css": [
-      "assets/app-vGVSNGno.css"
+      "assets/app-C9pG238o.css"
     ]
   }
 }

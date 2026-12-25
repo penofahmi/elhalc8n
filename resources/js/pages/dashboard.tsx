@@ -1,10 +1,10 @@
-import { Head } from '@inertiajs/react';
+import { Head, Link } from '@inertiajs/react';
 import AppLayout from '@/layouts/app-layout';
 import type { BreadcrumbItem } from '@/types';
 import { dashboard } from '@/routes';
 import { GlassCard, GlassCardHeader, GlassCardTitle, GlassCardContent } from '@/components/ui/glass-card';
 import { GlassTable, GlassTableHeader, GlassTableRow, GlassTableHead, GlassTableBody, GlassTableCell } from '@/components/ui/glass-table';
-import { Activity, Briefcase, MessageSquare, Star } from 'lucide-react';
+import { Activity, Briefcase, MessageSquare, Rocket, Star } from 'lucide-react';
 
 const breadcrumbs: BreadcrumbItem[] = [
     {
@@ -18,51 +18,70 @@ export default function Dashboard({ stats, recentMessages, systemLogs }: any) {
         <AppLayout breadcrumbs={breadcrumbs}>
             <Head title="Dashboard | Elhalc8n OS" />
             <div className="flex flex-col gap-6 p-4 sm:p-6 w-full max-w-7xl mx-auto">
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                        <h1 className="text-2xl font-bold text-white tracking-wide">Command Center</h1>
+                        <p className="text-sm text-gray-400">Overview of your SaaS products, portfolio projects, and inbox.</p>
+                    </div>
+                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#00FF41]/10 border border-[#00FF41]/30 text-[#00FF41] text-xs font-mono">
+                        <Activity className="h-3.5 w-3.5" />
+                        SYSTEM {stats.systemStatus}
+                    </div>
+                </div>
+
                 {/* Stats Row */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <GlassCard>
-                        <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
-                            <GlassCardTitle className="text-sm font-medium">Total Projects</GlassCardTitle>
-                            <Briefcase className="h-4 w-4 text-[#00FF41]" />
-                        </GlassCardHeader>
-                        <GlassCardContent>
-                            <div className="text-2xl font-bold text-white">{stats.totalProjects}</div>
-                            <p className="text-xs text-muted-foreground mt-1">Managed via CMS</p>
-                        </GlassCardContent>
-                    </GlassCard>
+                    <Link href="/admin/products" className="block">
+                        <GlassCard className="hover:border-[#00FF41]/40 transition-colors">
+                            <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
+                                <GlassCardTitle className="text-sm font-medium">SaaS Products</GlassCardTitle>
+                                <Rocket className="h-4 w-4 text-[#00FF41]" />
+                            </GlassCardHeader>
+                            <GlassCardContent>
+                                <div className="text-2xl font-bold text-white">{stats.totalProducts ?? 0}</div>
+                                <p className="text-xs text-muted-foreground mt-1">Apps & services catalog</p>
+                            </GlassCardContent>
+                        </GlassCard>
+                    </Link>
 
-                    <GlassCard>
-                        <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
-                            <GlassCardTitle className="text-sm font-medium">Total Skills</GlassCardTitle>
-                            <Star className="h-4 w-4 text-[#00FF41]" />
-                        </GlassCardHeader>
-                        <GlassCardContent>
-                            <div className="text-2xl font-bold text-white">{stats.totalSkills}</div>
-                            <p className="text-xs text-muted-foreground mt-1">Available in database</p>
-                        </GlassCardContent>
-                    </GlassCard>
+                    <Link href="/admin/projects" className="block">
+                        <GlassCard className="hover:border-[#00FF41]/40 transition-colors">
+                            <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
+                                <GlassCardTitle className="text-sm font-medium">Total Projects</GlassCardTitle>
+                                <Briefcase className="h-4 w-4 text-[#00FF41]" />
+                            </GlassCardHeader>
+                            <GlassCardContent>
+                                <div className="text-2xl font-bold text-white">{stats.totalProjects}</div>
+                                <p className="text-xs text-muted-foreground mt-1">Portfolio & open source</p>
+                            </GlassCardContent>
+                        </GlassCard>
+                    </Link>
 
-                    <GlassCard>
-                        <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
-                            <GlassCardTitle className="text-sm font-medium">Unread Messages</GlassCardTitle>
-                            <MessageSquare className="h-4 w-4 text-[#00FF41]" />
-                        </GlassCardHeader>
-                        <GlassCardContent>
-                            <div className="text-2xl font-bold text-white">{stats.unreadMessages}</div>
-                            <p className="text-xs text-muted-foreground mt-1">Need your attention</p>
-                        </GlassCardContent>
-                    </GlassCard>
+                    <Link href="/admin/skills" className="block">
+                        <GlassCard className="hover:border-[#00FF41]/40 transition-colors">
+                            <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
+                                <GlassCardTitle className="text-sm font-medium">Total Skills</GlassCardTitle>
+                                <Star className="h-4 w-4 text-[#00FF41]" />
+                            </GlassCardHeader>
+                            <GlassCardContent>
+                                <div className="text-2xl font-bold text-white">{stats.totalSkills}</div>
+                                <p className="text-xs text-muted-foreground mt-1">Available in database</p>
+                            </GlassCardContent>
+                        </GlassCard>
+                    </Link>
 
-                    <GlassCard>
-                        <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
-                            <GlassCardTitle className="text-sm font-medium">System Status</GlassCardTitle>
-                            <Activity className="h-4 w-4 text-[#00FF41]" />
-                        </GlassCardHeader>
-                        <GlassCardContent>
-                            <div className="text-2xl font-bold text-[#00FF41]">{stats.systemStatus}</div>
-                            <p className="text-xs text-muted-foreground mt-1">All services nominal</p>
-                        </GlassCardContent>
-                    </GlassCard>
+                    <Link href="/admin/messages" className="block">
+                        <GlassCard className="hover:border-[#00FF41]/40 transition-colors">
+                            <GlassCardHeader className="flex flex-row items-center justify-between pb-2">
+                                <GlassCardTitle className="text-sm font-medium">Unread Messages</GlassCardTitle>
+                                <MessageSquare className="h-4 w-4 text-[#00FF41]" />
+                            </GlassCardHeader>
+                            <GlassCardContent>
+                                <div className="text-2xl font-bold text-white">{stats.unreadMessages}</div>
+                                <p className="text-xs text-muted-foreground mt-1">Need your attention</p>
+                            </GlassCardContent>
+                        </GlassCard>
+                    </Link>
                 </div>
 
                 {/* Main Content Area */}

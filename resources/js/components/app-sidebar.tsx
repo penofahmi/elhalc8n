@@ -1,5 +1,5 @@
 import { Link } from '@inertiajs/react';
-import { Briefcase, Code, Folder, LayoutGrid, MessageSquare, Star } from 'lucide-react';
+import { Briefcase, Code, Globe, LayoutGrid, MessageSquare, Rocket, Star } from 'lucide-react';
 import { NavFooter } from '@/components/nav-footer';
 import { NavMain } from '@/components/nav-main';
 import { NavUser } from '@/components/nav-user';
@@ -23,6 +23,11 @@ const mainNavItems: NavItem[] = [
         icon: LayoutGrid,
     },
     {
+        title: 'Products (SaaS)',
+        href: '/admin/products',
+        icon: Rocket,
+    },
+    {
         title: 'Projects',
         href: '/admin/projects',
         icon: Briefcase,
@@ -41,6 +46,11 @@ const mainNavItems: NavItem[] = [
         title: 'Messages',
         href: '/admin/messages',
         icon: MessageSquare,
+    },
+    {
+        title: 'Site Settings',
+        href: '/admin/site-settings',
+        icon: Globe,
     },
 ];
 

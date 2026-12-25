@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Setting, Project, Skill, Experience } from '@/types/portfolio';
+import { Setting, Product, Project, Skill, Experience, SocialLink } from '@/types/portfolio';
 import { TerminalTheme } from '@/components/portfolio/TerminalTheme';
 import { ModernTheme } from '@/components/portfolio/ModernTheme';
 import { ThemeSwitcher } from '@/components/portfolio/ThemeSwitcher';
@@ -9,18 +9,21 @@ type ThemeMode = 'terminal' | 'modern';
 export default function Welcome({
     canRegister = true,
     settings,
-    projects,
-    skills,
-    experiences
+    products = [],
+    projects = [],
+    skills = [],
+    experiences = [],
+    socialLinks = [],
 }: {
     canRegister?: boolean;
     settings: Setting;
-    projects: Project[];
-    skills: Skill[];
-    experiences: Experience[];
+    products?: Product[];
+    projects?: Project[];
+    skills?: Skill[];
+    experiences?: Experience[];
+    socialLinks?: SocialLink[];
 }) {
-    // Default to modern theme, or retrieve from localStorage
-    const [theme, setTheme] = useState<ThemeMode>('terminal');
+    const [theme, setTheme] = useState<ThemeMode>('modern');
     const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
@@ -36,29 +39,34 @@ export default function Welcome({
         localStorage.setItem('portfolio_theme', newTheme);
     };
 
-    // Prevent hydration mismatch by not rendering theme until mounted
     if (!mounted) {
-        return <div className="min-h-screen bg-[#0c0c0c]" />; // simple fallback
+        return <div className="min-h-screen bg-[#050505]" />;
     }
 
     return (
         <>
             {theme === 'terminal' ? (
-                <TerminalTheme 
-                    settings={settings} 
-                    projects={projects} 
-                    skills={skills} 
-                    experiences={experiences} 
+                <TerminalTheme
+                    canRegister={canRegister}
+                    settings={settings}
+                    products={products}
+                    projects={projects}
+                    skills={skills}
+                    experiences={experiences}
+                    socialLinks={socialLinks}
                 />
             ) : (
-                <ModernTheme 
-                    settings={settings} 
-                    projects={projects} 
-                    skills={skills} 
-                    experiences={experiences} 
+                <ModernTheme
+                    canRegister={canRegister}
+                    settings={settings}
+                    products={products}
+                    projects={projects}
+                    skills={skills}
+                    experiences={experiences}
+                    socialLinks={socialLinks}
                 />
             )}
-            
+
             <ThemeSwitcher currentTheme={theme} onChange={handleThemeChange} />
         </>
     );
