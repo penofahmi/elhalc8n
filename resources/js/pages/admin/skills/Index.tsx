@@ -3,7 +3,7 @@ import AppLayout from '@/layouts/app-layout';
 import type { BreadcrumbItem } from '@/types';
 import { GlassCard, GlassCardHeader, GlassCardTitle, GlassCardContent } from '@/components/ui/glass-card';
 import { GlassTable, GlassTableHeader, GlassTableRow, GlassTableHead, GlassTableBody, GlassTableCell } from '@/components/ui/glass-table';
-import { Plus, Trash2, Edit, Search } from 'lucide-react';
+import { Github, Plus, RefreshCw, Trash2, Edit, Search } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
 import { ConfirmModal } from '@/components/ui/confirm-modal';
 import { Pagination } from '@/components/ui/pagination';
@@ -14,6 +14,7 @@ const breadcrumbs: BreadcrumbItem[] = [
 ];
 
 export default function SkillIndex({ skills, filters, flash }: any) {
+    const [syncing, setSyncing] = useState(false);
     const [deleteId, setDeleteId] = useState<number | null>(null);
     const [search, setSearch] = useState(filters?.search || '');
     const isFirstRender = useRef(true);
@@ -28,6 +29,14 @@ export default function SkillIndex({ skills, filters, flash }: any) {
         }, 300);
         return () => clearTimeout(timer);
     }, [search]);
+
+    const handleSyncSkills = () => {
+        setSyncing(true);
+        router.post('/admin/skills/github-sync', {}, {
+            preserveScroll: true,
+            onFinish: () => setSyncing(false),
+        });
+    };
 
     const confirmDelete = (id: number) => {
         setDeleteId(id);
@@ -47,15 +56,32 @@ export default function SkillIndex({ skills, filters, flash }: any) {
             <div className="flex flex-col gap-6 p-4 sm:p-6 w-full max-w-7xl mx-auto">
 
 
-                <div className="flex justify-between items-center">
-                    <h1 className="text-2xl font-bold text-white tracking-wide">Skills Management</h1>
-                    <Link 
-                        href="/admin/skills/create"
-                        className="flex items-center gap-2 bg-[#00FF41] hover:bg-[#00cc33] text-black px-4 py-2 rounded-md font-medium transition-all"
-                    >
-                        <Plus className="w-4 h-4" />
-                        New Skill
-                    </Link>
+                <div className="flex flex-wrap justify-between items-center gap-4">
+                    <div>
+                        <h1 className="text-2xl font-bold text-white tracking-wide">Skills Management</h1>
+                        <p className="text-sm text-gray-400">
+                            Auto-detect languages & frameworks from your GitHub repos (composer.json, package.json, Dockerfile, topics).
+                        </p>
+                    </div>
+                    <div className="flex flex-wrap gap-3">
+                        <button
+                            type="button"
+                            onClick={handleSyncSkills}
+                            disabled={syncing}
+                            className="flex items-center gap-2 bg-[#00FF41]/10 hover:bg-[#00FF41]/20 text-[#00FF41] border border-[#00FF41]/30 px-4 py-2 rounded-md transition-all disabled:opacity-50"
+                        >
+                            <Github className="w-4 h-4" />
+                            {syncing ? 'Scanning GitHub Repos...' : 'Auto-Detect from GitHub'}
+                            <RefreshCw className={`w-4 h-4 ml-1 ${syncing ? 'animate-spin' : ''}`} />
+                        </button>
+                        <Link 
+                            href="/admin/skills/create"
+                            className="flex items-center gap-2 bg-[#00FF41] hover:bg-[#00cc33] text-black px-4 py-2 rounded-md font-medium transition-all"
+                        >
+                            <Plus className="w-4 h-4" />
+                            New Skill
+                        </Link>
+                    </div>
                 </div>
 
                 <div className="bg-white/5 border border-white/10 p-3 rounded-2xl backdrop-blur-md mb-4 shadow-lg">

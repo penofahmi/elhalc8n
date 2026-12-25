@@ -62,6 +62,7 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->name('admin.')->group(
     Route::resource('experiences', ExperienceController::class);
     Route::resource('messages', MessageController::class)->only(['index', 'show', 'destroy']);
     Route::post('github-sync', [GithubSyncController::class, 'sync'])->name('github.sync');
+    Route::post('skills/github-sync', [GithubSyncController::class, 'syncSkills'])->name('skills.github-sync');
 
     Route::get('site-settings', [SiteSettingController::class, 'edit'])->name('site-settings.edit');
     Route::post('site-settings', [SiteSettingController::class, 'update'])->name('site-settings.update');

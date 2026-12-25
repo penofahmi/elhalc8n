@@ -35,4 +35,15 @@ return [
         ],
     ],
 
+    'github' => [
+        'username' => env('GITHUB_USERNAME', 'penoFahmi'),
+        'token' => env('GITHUB_TOKEN'),
+        'include_private_for_skills' => env('GITHUB_INCLUDE_PRIVATE_FOR_SKILLS', true),
+    ],
+
+    'groq' => [
+        'api_key' => env('GROQ_API_KEY'),
+        'model' => env('GROQ_MODEL', 'llama-3.1-8b-instant'),
+    ],
+
 ];
